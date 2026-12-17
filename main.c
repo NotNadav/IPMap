@@ -166,4 +166,4 @@ int main(int argc, char **argv)
     ShellExecuteA(NULL, "open", url, NULL, NULL, SW_SHOWNORMAL);
 
     return 0;
-}
+}aa
